@@ -10,7 +10,7 @@ function Awards() {
             </div>
             <div className='col'>
                 <h2>Largest stock broker in India</h2>
-                <p>2+ million Zerodha clients contribute to over 15% of all retail order volumes in India daily by tradin and investin in:</p>
+                <p>2+ million Plutofy clients contribute to over 15% of all retail order volumes in India daily by tradin and investin in:</p>
                 <div className='row align-items-center mt-5'>
                     <ul className='col'>
                         <li className='mb-3'>Futures options</li>
