@@ -15,7 +15,7 @@ function Footer() {
                                 {/* Content */}
                                 <img src='media/images/navbar-logo.png' className='w-50'></img>
                                 <p>
-                                    © 2010 - 2025, Plutofy Broking Ltd.
+                                    © 2025, Plutofy Broking Ltd.
                                     All rights reserved.
                                 </p>
                                 <div>
@@ -78,7 +78,7 @@ function Footer() {
                                     Support
                                 </h6>
                                 <p>
-                                    <a href="#!" classNameName="text-reset text-decoration-none">Contact us</a>
+                                    <a href="#!" className="text-reset text-decoration-none">Contact us</a>
                                 </p>
                                 <p>
                                     <a href="#!" className="text-reset text-decoration-none">Support portal</a>
@@ -165,26 +165,44 @@ function Footer() {
                     </div>
                 </section>
                 {/* Section: Links  */}
-                <section className='row text-secondary' style={{fontSize:"0.7rem",color:"#9b9b9b"}}>
-                    <p>Plutofy Broking Ltd.: Member of NSE, BSE​ &​ MCX – SEBI Registration no.: INZ000031633 CDSL/NSDL: Depository services through Plutofy Broking Ltd. – SEBI Registration no.: IN-DP-431-2019 Registered Address: Plutofy Broking Ltd., #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School, J.P Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any complaints pertaining to securities broking please write to complaints@Plutofy.com, for DP related to dp@Plutofy.com. Please ensure you carefully read the Risk Disclosure Document as prescribed by SEBI | ICF
+                <section className='row text-secondary' style={{ fontSize: "0.7rem", color: "#9b9b9b" }}>
+                    <p>
+                        Plutofy Broking Ltd.: Demo content for website/portfolio use only — not a licensed broker or financial intermediary. Depository and exchange memberships shown below are fictional and for display purposes only. Registered Address (demo): Plutofy Broking Ltd., #153/154, 4th Cross, Dollars Colony, Opp. Clarence Public School, J.P. Nagar 4th Phase, Bengaluru - 560078, Karnataka, India. For any queries (demo), write to <a href="mailto:contact@plutofy.com" className="text-decoration-none">contact@plutofy.com</a>. For DP-related (demo) queries write to <a href="mailto:dp@plutofy.com" className="text-decoration-none">dp@plutofy.com</a>. Please note: the content on this page is fictional and created for demonstration/portfolio purposes only.
                     </p>
 
-                    <p>Procedure to file a complaint on SEBI SCORES: Register on SCORES portal. Mandatory details for filing complaints on SCORES: Name, PAN, Address, Mobile Number, E-mail ID. Benefits: Effective Communication, Speedy redressal of the grievances</p>
+                    <p>
+                        Procedure to file a complaint on regulatory portals (demo): Register on the relevant portal. Mandatory details generally required for filing complaints include: Name, PAN, Address, Mobile Number, and E-mail ID. Benefits of using official grievance portals include effective communication and timely redressal of grievances.
+                    </p>
 
-                    <p>Smart Online Dispute Resolution | Grievances Redressal Mechanism</p>
+                    <p>
+                        <a href="#" className="text-decoration-none">Smart Online Dispute Resolution | Grievances Redressal Mechanism (demo)</a>
+                    </p>
 
-                    <p>Investments in securities market are subject to market risks; read all the related documents carefully before investing.</p>
+                    <p>
+                        Investments in securities market are subject to market risks; read all the related documents carefully before investing. The text above is illustrative only and does not constitute financial advice.
+                    </p>
 
-                    <p>Attention investors: 1) Stock brokers can accept securities as margins from clients only by way of pledge in the depository system w.e.f September 01, 2020. 2) Update your e-mail and phone number with your stock broker / depository participant and receive OTP directly from depository on your e-mail and/or mobile number to create pledge. 3) Check your securities / MF / bonds in the consolidated account statement issued by NSDL/CDSL every month.</p>
+                    <p>
+                        Attention investors (generic guidance): 1) Stock brokers should accept securities as margins from clients only through the depository pledge mechanism (check current regulatory rules). 2) Keep your e-mail and phone number updated with your broker / depository participant to receive OTPs and transaction alerts. 3) Regularly check your holdings in consolidated account statements issued by depositories.
+                    </p>
 
-                    <p>India's largest broker based on networth as per NSE. NSE broker factsheet</p>
+                    <p>
+                        Note (demo): Claims such as “India's largest broker” or exchange-specific facts are intentionally omitted or fictional in this demo text. Replace with accurate, verifiable statements only if you have supporting documentation and regulatory registrations.
+                    </p>
 
-                   <p> "Prevent unauthorised transactions in your account. Update your mobile numbers/email IDs with your stock brokers. Receive information of your transactions directly from Exchange on your mobile/email at the end of the day. Issued in the interest of investors. KYC is one time exercise while dealing in securities markets - once KYC is done through a SEBI registered intermediary (broker, DP, Mutual Fund etc.), you need not undergo the same process again when you approach another intermediary." Dear Investor, if you are subscribing to an IPO, there is no need to issue a cheque. Please write the Bank account number and sign the IPO application form to authorize your bank to make payment in case of allotment. In case of non allotment the funds will remain in your bank account. As a business we don't give stock tips, and have not authorized anyone to trade on behalf of others. If you find anyone claiming to be part of Plutofy and offering such services, please create a ticket here.</p>
+                    <p>
+                        <strong>Security advice (general):</strong> Prevent unauthorized transactions in your accounts — update mobile numbers and e-mail IDs with your intermediaries and opt to receive transaction alerts. KYC is a one-time exercise when done through a SEBI-registered intermediary; confirm the status with the intermediary you engage with. If you are subscribing to an IPO, follow bank/issuer instructions — usually authorisation to debit your account is done via your bank (check the IPO/ASBA instructions).
+                    </p>
+
+                    <p>
+                        As a demo firm, Plutofy does not provide stock tips and has not authorised anyone to trade on behalf of clients. If you encounter anyone claiming to represent Plutofy and offering such services, do not share personal or financial details and <a href="#" className="text-decoration-none">create a ticket here (demo)</a>.
+                    </p>
+
                 </section>
 
                 {/* Copyright */}
                 <div className="text-center p-4" style={{ backgroundColor: "rgba(0, 0, 0, 0.05);" }}>
-                    © 2021 Copyright:
+                    © 2025 Copyright:
                     <a className="text-reset text-decoration-none fw-bold" href="https://mdbootstrap.com/">Plutofy.com</a>
                 </div>
                 {/* Copyright */}

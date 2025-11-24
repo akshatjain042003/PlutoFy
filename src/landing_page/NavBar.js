@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 function NavBar() {
     return (
-        <div className='container'>
+        <div className='container sticky-top mb-5'>
             <nav className="navbar navbar-expand-lg navbar-light bg-light">
                 <Link to={"/"} className="navbar-brand" href="#"><img src='media/images/navbar-logo.png' className='w-25 h-25'></img></Link>
                 <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
