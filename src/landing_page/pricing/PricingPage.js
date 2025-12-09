@@ -1,19 +1,13 @@
 import React from 'react';
 
 import Hero from './Hero';
-import Equity_currecy from './Equity_currecy';
-import ChargesSec from './ChargesSec';
-import DematSec from './DematSec';
-import OptionalCharges from './OptionalCharges';
+import OpenAccount from '../OpenAccount';
 import ChargesExplained from './ChargesExplained';
 function PricingPage() {
   return (
     <>
       <Hero />
-      <Equity_currecy/>
-      <ChargesSec/>
-      <DematSec/>
-      <OptionalCharges/>
+      <OpenAccount/>
       <ChargesExplained/>
     </>
   );
